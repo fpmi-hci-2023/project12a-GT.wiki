@@ -1,7 +1,7 @@
 Welcome to the project12a-GT wiki!
 
 # This is the docs for GatherTogether project
-_Note: current project files are in the development branch_
+_Note: current up-to-date project files are in the development branch_
 * [Description](https://github.com/fpmi-hci-2023/project12a-GT/wiki/Description#gt-project-description)
 
 * [API docs](https://github.com/fpmi-hci-2023/project12a-GT/wiki/API-docs)
