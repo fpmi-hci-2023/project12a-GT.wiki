@@ -1,7 +1,7 @@
 # GT project description
 The Meetup Finder application is designed to organize and search for meetings in your area, circles with interests and hobbies of users. This app helps people find events, groups and activities that match their passions and allows them to meet like-minded people. Here are the main features provided by the application:
 
-* ** Search events and groups**
+* **Search events and groups**
 Users can search for events and groups based on interests and hobbies. For example, they might be looking for groups for board games, photography classes, events, etc. The app provides a user-friendly interface to search and display results based on the user's location.
 
 * **Creation and organization of meetings**
